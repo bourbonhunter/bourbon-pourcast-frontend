@@ -1,13 +1,10 @@
 ExpectedDate,AnnouncedDate,ConfirmedDate,Store,Brand,Board,Status,DaysSinceLast,Source
-2026-12-03,,,"7200 Sandy Fork Rd., Raleigh, NC 27609",,Wake County ABC,Expected,44,aim_overdue_watch
-2026-12-03,,,"7336 Creedmoor Rd., Raleigh, NC 27613",,Wake County ABC,Expected,29,aim_expected_window
-2026-12-04,,,"1415 E. Williams St., Apex, NC 27617",,Wake County ABC,Expected,44,aim_overdue_watch
-2026-12-04,,,"1793 West Williams St., Apex, NC 27502",,Wake County ABC,Expected,27,aim_overdue_watch
-2026-12-04,,,"4009 Davis Dr., Morrisville, NC 27560",,Wake County ABC,Expected,44,aim_overdue_watch
-2026-12-04,,,"420 Woodburn Rd., Raleigh, NC 27605",,Wake County ABC,Expected,44,aim_overdue_watch
-2026-12-04,,,"6809 Davis Circle, Raleigh, NC 27612",,Wake County ABC,Expected,44,aim_overdue_watch
-2026-12-08,,,"1601-61 Cross Link Rd., Raleigh, NC 27610",,Wake County ABC,Expected,31,aim_overdue_watch
-2026-12-09,,,"4501 Vineyard Pine Ln., Rolesville, NC 27571",,Wake County ABC,Expected,44,aim_overdue_watch
+2026-12-04,,,"1415 E. Williams St., Apex, NC 27617",,Wake County ABC,Expected,45,aim_overdue_watch
+2026-12-04,,,"1793 West Williams St., Apex, NC 27502",,Wake County ABC,Expected,28,aim_overdue_watch
+2026-12-04,,,"420 Woodburn Rd., Raleigh, NC 27605",,Wake County ABC,Expected,45,aim_overdue_watch
+2026-12-04,,,"6809 Davis Circle, Raleigh, NC 27612",,Wake County ABC,Expected,45,aim_overdue_watch
+2026-12-08,,,"1601-61 Cross Link Rd., Raleigh, NC 27610",,Wake County ABC,Expected,32,aim_overdue_watch
+2026-12-09,,,"4501 Vineyard Pine Ln., Rolesville, NC 27571",,Wake County ABC,Expected,45,aim_overdue_watch
 ,2025-06-16,,"200 New Rand Road, Garner, NC 27529",EAGLE RARE 10Y,Wake County ABC,Dropped,,legacy_drop_history
 ,2025-07-22,,"1222 New Bern Ave., Raleigh, NC 27401",EAGLE RARE 10Y,Wake County ABC,Dropped,,legacy_drop_history
 ,2025-07-23,,"11360 Capital Blvd., Wake Forest, NC 27587",E.H. TAYLOR JR. SMALL BATCH,Wake County ABC,Dropped,,legacy_drop_history
@@ -1352,3 +1349,9 @@ ExpectedDate,AnnouncedDate,ConfirmedDate,Store,Brand,Board,Status,DaysSinceLast,
 2026-10-22,2026-11-30,,"2645 Appliance Ct., Raleigh, NC 27604",OLD FORESTER SINGLE BARREL (BTB),Wake County ABC,Dropped,,canonical_allocation_event
 2026-12-03,2026-11-30,,"6301 Town Center Dr., Raleigh, NC 27614",FOUR ROSES SINGLE BARREL OESQ,Wake County ABC,Dropped,,canonical_allocation_event
 2026-10-21,2026-12-01,,"7911 ACC Blvd., Raleigh, NC 27617",BLADE BOW SOLERA RESERVE 12Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-04,2026-12-02,,"4009 Davis Dr., Morrisville, NC 27560",BLANTON'S BOURBON,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-04,2026-12-02,,"4009 Davis Dr., Morrisville, NC 27560",BUFFALO TRACE BOURBON WHISKEY,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-04,2026-12-02,,"4009 Davis Dr., Morrisville, NC 27560",EAGLE RARE 10Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-04,2026-12-02,,"4009 Davis Dr., Morrisville, NC 27560",ELIJAH CRAIG 18Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-03,2026-12-02,,"7200 Sandy Fork Rd., Raleigh, NC 27609",BLADE BOW SOLERA RESERVE 12Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-03,2026-12-02,,"7200 Sandy Fork Rd., Raleigh, NC 27609",PEERLESS DOUBLE OAK BOURBON,Wake County ABC,Dropped,,canonical_allocation_event
