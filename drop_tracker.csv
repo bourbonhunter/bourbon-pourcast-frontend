@@ -1,8 +1,7 @@
 ExpectedDate,AnnouncedDate,ConfirmedDate,Store,Brand,Board,Status,DaysSinceLast,Source
-2026-12-24,,,"4215 The Circle at North Hills Rd., Raleigh, NC 27609",,Wake County ABC,Expected,34,aim_overdue_watch
-2026-12-24,,,"7336 Creedmoor Rd., Raleigh, NC 27613",,Wake County ABC,Expected,49,aim_overdue_watch
-2026-12-25,,,"1793 West Williams St., Apex, NC 27502",,Wake County ABC,Expected,47,aim_overdue_watch
-2026-12-25,,,"420 Woodburn Rd., Raleigh, NC 27605",,Wake County ABC,Expected,64,aim_overdue_watch
+2026-12-24,,,"4215 The Circle at North Hills Rd., Raleigh, NC 27609",,Wake County ABC,Expected,35,aim_overdue_watch
+2026-12-24,,,"7336 Creedmoor Rd., Raleigh, NC 27613",,Wake County ABC,Expected,50,aim_overdue_watch
+2026-12-25,,,"420 Woodburn Rd., Raleigh, NC 27605",,Wake County ABC,Expected,65,aim_overdue_watch
 ,2025-06-16,,"200 New Rand Road, Garner, NC 27529",EAGLE RARE 10Y,Wake County ABC,Dropped,,legacy_drop_history
 ,2025-07-22,,"1222 New Bern Ave., Raleigh, NC 27401",EAGLE RARE 10Y,Wake County ABC,Dropped,,legacy_drop_history
 ,2025-07-23,,"11360 Capital Blvd., Wake Forest, NC 27587",E.H. TAYLOR JR. SMALL BATCH,Wake County ABC,Dropped,,legacy_drop_history
@@ -1428,3 +1427,13 @@ ExpectedDate,AnnouncedDate,ConfirmedDate,Store,Brand,Board,Status,DaysSinceLast,
 2026-12-18,2026-12-18,,"665 Cary Towne Blvd., Cary, NC 27511",EAGLE RARE 12Y,Wake County ABC,Dropped,,canonical_allocation_event
 2026-12-18,2026-12-18,,"665 Cary Towne Blvd., Cary, NC 27511",OLD FITZGERALD 7Y BIB,Wake County ABC,Dropped,,canonical_allocation_event
 2026-12-18,2026-12-18,,"665 Cary Towne Blvd., Cary, NC 27511",STAGG BOURBON,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-01,2026-12-22,,"1222 New Bern Ave., Raleigh, NC 27401",EAGLE RARE 10Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-01,2026-12-22,,"1222 New Bern Ave., Raleigh, NC 27401",OLD FITZGERALD 7Y BIB,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-25,2026-12-22,,"1793 West Williams St., Apex, NC 27502",BLANTON'S BOURBON,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-25,2026-12-22,,"1793 West Williams St., Apex, NC 27502",EAGLE RARE 10Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-25,2026-12-22,,"1793 West Williams St., Apex, NC 27502",EAGLE RARE 12Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-12-25,2026-12-22,,"1793 West Williams St., Apex, NC 27502",OLD FITZGERALD 7Y BIB,Wake County ABC,Dropped,,canonical_allocation_event
+2026-10-23,2026-12-22,,"704 Money Ct., Knightdale, NC 27545",BUFFALO TRACE BOURBON WHISKEY,Wake County ABC,Dropped,,canonical_allocation_event
+2026-10-23,2026-12-22,,"704 Money Ct., Knightdale, NC 27545",EAGLE RARE 10Y,Wake County ABC,Dropped,,canonical_allocation_event
+2026-10-23,2026-12-22,,"704 Money Ct., Knightdale, NC 27545",MICHTER'S TOASTED BARR STR RYE,Wake County ABC,Dropped,,canonical_allocation_event
+2026-10-23,2026-12-22,,"704 Money Ct., Knightdale, NC 27545",OLD FITZGERALD 7Y BIB,Wake County ABC,Dropped,,canonical_allocation_event
